@@ -39,4 +39,11 @@ No component was edited, which is the whole point of the template.
 
 ---
 
+## 💼 Want a digital menu for your restaurant?
+
+I build QR digital menus for restaurants and cafés in Syria.
+[Contact me on LinkedIn](https://www.linkedin.com/in/sa3ed-al-haj-hussein) · [Portfolio](https://sa3ed-031.github.io)
+
+---
+
 Built by [Saeed Al-Haj Hussein](https://sa3ed-031.github.io) · All rights reserved.

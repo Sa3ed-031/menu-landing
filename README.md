@@ -27,7 +27,7 @@ This page was created from the [Landing Template](https://github.com/Sa3ed-031/l
 
 The fonts (Cairo & Tajawal, self-hosted) are the template's defaults.
 
-No component was edited, which is the whole point of the template.
+To build this page, I only changed the config files; the component fixes came from the template itself.
 
 ## 🛠️ Tech Stack
 
@@ -46,4 +46,4 @@ I build QR digital menus for restaurants and cafés in Syria.
 
 ---
 
-Built by [Saeed Al-Haj Hussein](https://sa3ed-031.github.io) · All rights reserved.
+© 2026 Built by [Saeed Al-Haj Hussein](https://sa3ed-031.github.io) · All rights reserved.

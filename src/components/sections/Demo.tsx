@@ -8,11 +8,7 @@ import { Button } from "@/components/ui/Button";
 import { Section } from "@/components/ui/Section";
 import { PhoneFrame } from "@/components/ui/PhoneFrame";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-
-// عرض الموبايل الحقيقي اللي بينعرض فيه المنيو، وبعدين بيتصغّر ليفوت بالإطار
-const SCREEN_WIDTH = 390;
-const FRAME_WIDTH = 256;
-const SCALE = FRAME_WIDTH / SCREEN_WIDTH;
+import { LiveScreen } from "@/components/ui/LiveScreen";
 
 export async function Demo({
   data,
@@ -35,19 +31,7 @@ export async function Demo({
       <div className="lg:flex-row lg:gap-20 w-full flex flex-col items-center justify-center gap-10">
         <Reveal direction="none">
           <PhoneFrame>
-            <div className="w-full h-full relative overflow-hidden">
-              <iframe
-                src={data.url}
-                title={data.title}
-                loading="lazy"
-                className="absolute top-0 left-0 border-0 origin-top-left"
-                style={{
-                  width: SCREEN_WIDTH,
-                  height: (SCREEN_WIDTH * 19) / 9,
-                  transform: `scale(${SCALE})`,
-                }}
-              />
-            </div>
+            <LiveScreen src={data.url} title={data.title} />
           </PhoneFrame>
         </Reveal>
 

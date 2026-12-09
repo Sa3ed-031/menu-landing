@@ -8,12 +8,23 @@ import { Hero } from "@/components/sections/Hero";
 import { Problem } from "@/components/sections/Problem";
 import { Steps } from "@/components/sections/Steps";
 import { Features } from "@/components/sections/Features";
+import { Demo } from "@/components/sections/Demo";
 import { Faq } from "@/components/sections/Faq";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { Footer } from "@/components/sections/Footer";
 
-const { header, hero, problem, steps, features, faq, cta, footer, order } =
-  content;
+const {
+  header,
+  hero,
+  problem,
+  steps,
+  features,
+  demo,
+  faq,
+  cta,
+  footer,
+  order,
+} = content;
 
 type RenderProps = { variant: SectionVariant; isFirst: boolean };
 
@@ -22,6 +33,7 @@ const renderers: Record<SectionKey, (props: RenderProps) => React.ReactNode> = {
   problem: (props) => <Problem data={problem} {...props} />,
   steps: (props) => <Steps data={steps} {...props} />,
   features: (props) => <Features data={features} {...props} />,
+  demo: (props) => <Demo data={demo} {...props} />,
   faq: (props) => <Faq data={faq} {...props} />,
   cta: (props) => <FinalCta data={cta} {...props} />,
 };

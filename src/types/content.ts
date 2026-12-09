@@ -3,6 +3,7 @@ export type SectionKey =
   | "problem"
   | "steps"
   | "features"
+  | "demo"
   | "faq"
   | "cta";
 
@@ -68,6 +69,16 @@ export type FeaturesSection = {
   items: IconItem[];
 };
 
+// قسم "جرّب بنفسك": ديمو حي داخل موبايل + QR
+export type DemoSection = {
+  enabled: boolean;
+  title: string;
+  subtitle?: string;
+  url: string;
+  qrLabel: string;
+  cta: Cta;
+};
+
 export type FaqItem = {
   question: string;
   answer: string;
@@ -100,6 +111,7 @@ export type SiteContent = {
   problem: ProblemSection;
   steps: StepsSection;
   features: FeaturesSection;
+  demo: DemoSection;
   faq: FaqSection;
   cta: CtaSection;
   footer: FooterContent;

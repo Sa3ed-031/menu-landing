@@ -1,6 +1,7 @@
 import type { SiteContent } from "@/types/content";
 
 const whatsapp = "https://wa.me/963947987511";
+const demoUrl = "https://sa3ed-031.github.io/narenj-menu/";
 
 export const content: SiteContent = {
   meta: {
@@ -17,13 +18,14 @@ export const content: SiteContent = {
     logo: "Sa3ed Lab",
     links: [
       { label: "كيف بيشتغل", href: "#how" },
+      { label: "جرّبه", href: "#demo" },
       { label: "الميزات", href: "#features" },
       { label: "أسئلة", href: "#faq" },
     ],
     cta: { label: "تواصل معي", href: whatsapp },
   },
 
-  order: ["hero", "problem", "steps", "features", "faq", "cta"],
+  order: ["hero", "problem", "steps", "demo", "features", "faq", "cta"],
 
   hero: {
     enabled: true,
@@ -32,6 +34,7 @@ export const content: SiteContent = {
     subtitle:
       "الزبون بيمسح الـ QR على الطاولة، وبيشوف أصنافك بصورها وأسعارها. وإذا تغيّرت الأسعار، بتتعدّل فوراً بدون ما تطبع من جديد.",
     primaryCta: { label: "اطلب منيو لمطعمك", href: whatsapp },
+    secondaryCta: { label: "جرّب المنيو", href: "#demo" },
   },
 
   problem: {
@@ -103,6 +106,16 @@ export const content: SiteContent = {
         text: "آيفون أو أندرويد، قديم أو جديد.",
       },
     ],
+  },
+
+  demo: {
+    enabled: true,
+    title: "جرّبه بنفسك",
+    subtitle:
+      "هاد منيو «نارنج»، كافيه تجريبي. تصفّح الأصناف، وضيف للسلة، وجرّب الطلب متل زبونك بالضبط.",
+    url: demoUrl,
+    qrLabel: "امسح الكود بكاميرا موبايلك",
+    cta: { label: "افتح المنيو", href: demoUrl },
   },
 
   faq: {
